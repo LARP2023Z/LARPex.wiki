@@ -32,3 +32,5 @@ All that needs to be done is to put in the description `Closes <issue id>` in th
 ## Closing issues
 **When merging PR**, the issue will **close** along with the PR. It then will automatically move to `Done` in the kanban [board](https://github.com/orgs/LARP2023Z/projects/1/views/2) of **project** inside **organisation**. If the issue **does not have a PR linked to it**, then it should be closed manually, that action should automatically move it in the board to `Done`.
 ![image](https://github.com/LARP2023Z/LARPex_design/assets/72550341/868abb13-f791-4d55-963d-b79ddbbd4a59)
+## Adding new entries to the wiki
+The only thing that should be done is to add related information to the same pages and add new pages if you believe that there is a need for it. 
