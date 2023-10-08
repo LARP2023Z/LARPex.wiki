@@ -4,16 +4,22 @@ When creating new issue, in order for it to be tracked by the organisation's wor
 * `feat-fe: <short description of the task>` for front end issues,
 * `feat-be: <short description of the task>` for back end issues,
 * `feat-db: <short description of the task>` for database issues.
+
+
 :warning: Keep in mind that issues not abiding by this form should not be tracked in the sprint or present in the project.
+
+
 (3) Issue should be tagged with corresponding tags.
 ![adding-issue](https://github.com/LARP2023Z/LARPex_design/assets/72550341/dc0dc78c-8fd2-4757-8b26-2e07273699b8)
 ## Creating pull requests
 When creating PR's related to an issue remember:
-*(1) PR names should be in convention of issues, with the `feat-*` prefix,
-*(2) Architects reserve the right of approving PRs, **no PR should be merged without an architects aproval**.
-*(3) One of each team members should assign themselves to an issue,
-*(4) `Projects` field should be empty, the linking of issues to PRs will be in `Linking PRs to issues`,
-* branches should be compliant with these names:
+* (1) PR names should be in convention of issues, with the `feat-*` prefix,
+* (2) Architects reserve the right of approving PRs, **no PR should be merged without an architects aproval**.
+* (3) One of each team members should assign themselves to an issue,
+* (4) `Projects` field should be empty, the linking of issues to PRs will be in `Linking PRs to issues`,
+
+
+Branches should be compliant with these names:
    * `feature/be/<branch name>` for back end features
    * `feature/fe/<branch name>` for front end features
    * `feature/db/<branch name>` for database features and updates
